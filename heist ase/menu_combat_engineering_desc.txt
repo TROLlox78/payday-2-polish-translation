@@ -1,0 +1,5 @@
+BASIC: ##$basic;##
+The radius of your trip mine explosion is increased by ##$multibasic;##.
+
+ACE: ##$pro;##
+Your trip mine damage is increased by ##$multipro;##.

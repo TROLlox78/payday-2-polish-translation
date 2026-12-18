@@ -1,0 +1,5 @@
+BASIC: ##$basic;##
+You gain ##$multibasic2;## weapon accuracy with all SMGs, Assault Rifles and Sniper Rifles fired in single shot fire mode. 
+
+ACE: ##$pro;##
+You gain a ##$multipro2;## accuracy bonus while aiming down sights with all SMGs, Assault Rifles and Sniper Rifles fired in single shot fire mode.

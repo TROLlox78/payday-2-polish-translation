@@ -1,0 +1,5 @@
+BASIC: ##$basic;##
+You can throw bags ##$multibasic;## further.
+
+ACE: ##$pro;##
+For each ##$multipro2;## armor points the bag movement penalty is reduced by ##$multipro3;##

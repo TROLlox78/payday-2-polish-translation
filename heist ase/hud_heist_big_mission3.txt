@@ -1,0 +1,1 @@
+Figure out which staff computer it is and access it locally. Worst case scenario you can always hack them all.

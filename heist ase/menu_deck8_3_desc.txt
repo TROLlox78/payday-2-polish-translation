@@ -1,0 +1,1 @@
+When you are within medium range of an enemy, you receive an additional ##$multiperk;## less damage from enemies.

@@ -1,0 +1,9 @@
+BASIC: ##$basic;##
+The lower your health, the more damage you do. When your health is below ##$multibasic3;##, you will do up to ##$multibasic2;## more melee and saw damage.
+
+ACE: ##$pro;##
+The lower your health, the more damage you do. When your health is below ##$multipro3;##, you will do up to ##$multipro2;## more damage with ranged weapons as well.
+
+Note: Does not apply to melee damage, throwables, grenade launchers, bows, crossbows and the HRL-7 Rocket Launcher.
+
+Entering berserker state negates third party regeneration effects

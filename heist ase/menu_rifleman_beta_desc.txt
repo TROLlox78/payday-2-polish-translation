@@ -1,0 +1,7 @@
+BASIC: ##$basic;##
+Your snap to zoom is ##$multibasic;## faster with all weapons.
+
+Your movement speed is unhindered while using steel sight.
+
+ACE: ##$pro;##
+Your weapon zoom level is increased by ##$multipro;## with all weapons. Your weapon accuracy while moving with SMGs, Assault Rifles and Sniper Rifles is increased by ##$multipro2;##.

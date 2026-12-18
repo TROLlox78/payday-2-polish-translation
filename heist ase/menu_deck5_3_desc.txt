@@ -1,0 +1,5 @@
+Dual wielded weapons have a ##$multiperk5;## stability penalty.
+
+Your armor recovery rate is increased by an additional ##$multiperk;##.
+
+Ammo capacity for your akimbo weapons are increased by ##$multiperk4;##

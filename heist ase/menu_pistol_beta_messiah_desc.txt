@@ -1,0 +1,5 @@
+BASIC: ##$basic;##
+While in bleedout, you can revive yourself if you kill an enemy. You only have ##$multibasic;## charge.
+
+ACE: ##$pro;##
+Your messiah charge is replenished whenever you use a doctor bag.

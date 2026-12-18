@@ -1,0 +1,5 @@
+BASIC:##$basic;##
+Increases your reload speed with SMGs, Assault Rifles and Sniper Rifles by ##$multibasic;##.
+
+ACE: ##$pro;##
+Any killing headshot will reduce your reload time by ##$multipro;## for ##$multipro2;## seconds. Can only be triggered by SMGs, Assault Rifles and Sniper Rifles fired in single shot fire mode.

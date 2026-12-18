@@ -1,0 +1,1 @@
+Change the decay of your Hysteria Stacks to ##$multiperk;## every ##$multiperk2;## seconds.

@@ -1,0 +1,3 @@
+To use the Sentry Gun, you need to place it by holding . Upon deployment it will use up 30% of your weapons' total ammo. It can be destroyed by firing at it, but by picking it up it will be automatically repaired and the remaining Sentry Gun ammo returns to your total ammo. As it runs out of ammo it will stop firing, but by re-deploying it will be reloaded.
+
+The Sentry Gun automatically aims and fires at targets that are detected by its sensors. It's commonly used as a distraction, drawing attention from you and your team.

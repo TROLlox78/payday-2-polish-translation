@@ -1,0 +1,1 @@
+Allow or disallow people to join the game in the middle of playing.

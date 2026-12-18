@@ -1,0 +1,7 @@
+BASIC: ##$basic;##
+You deal ##$multibasic2;## more damage with all silenced weapons.
+
+ACE: ##$pro;##
+You deal an additional ##$multipro3;## more damage with all silenced weapons.
+
+Note: Does not apply to Suppressed Sentry Guns.

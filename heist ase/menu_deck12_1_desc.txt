@@ -1,0 +1,3 @@
+The lower your health, the more armor recovery rate you have. When your health is below ##$multiperk;##, you will gain up to ##$multiperk2;## armor recovery rate.
+
+NOTE: Entering this state negates third party regeneration effects.

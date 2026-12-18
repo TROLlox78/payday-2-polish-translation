@@ -1,0 +1,5 @@
+BASIC: ##$basic;##
+When your armor breaks your movement speed is increased by ##$multibasic;## for ##$multibasic2;## seconds.
+
+ACE:##$pro;##
+This effect also applies to your crew when triggered.

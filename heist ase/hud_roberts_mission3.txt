@@ -1,0 +1,1 @@
+Wait for the timelock to open the vault. Keep an eye out on the timer.

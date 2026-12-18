@@ -1,0 +1,5 @@
+BASIC: ##$basic;##
+When tased, the shock effect has a ##$multibasic;## chance to backfire on the Taser, knocking them back.
+
+ACE: ##$pro;##
+When tased, you are able to free yourself from the taser by interacting with it within ##$multipro2;## seconds of getting tased.

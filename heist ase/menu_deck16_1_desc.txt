@@ -1,0 +1,1 @@
+Every time you or your crew perfoms a kill you will gain ##$multiperk;## health and ##$multiperk2;## armor. This cannot occur more than ##$multiperk3;## times every ##$multiperk4;## seconds.

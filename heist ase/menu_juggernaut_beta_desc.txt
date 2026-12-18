@@ -1,0 +1,5 @@
+BASIC: ##$basic;##
+Your total armor value is increased by ##$multibasic;##.
+
+ACE: ##$pro;##
+Unlocks the ability to wear the Improved Combined Tactical Vest.

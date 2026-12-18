@@ -1,0 +1,3 @@
+Your chance to dodge is increased by ##$multiperk;## for ballistic vests.
+
+Your armor is increased by ##$multiperk2;## for ballistic vests.

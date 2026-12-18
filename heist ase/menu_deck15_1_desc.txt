@@ -1,0 +1,5 @@
+Instead of fully regenerating armor when out of combat, The Anarchist will continuously regenerate armor throughout the entire combat. Heavier armor regenerates more armor, but during longer intervals.
+
+When your armor gets depleted you will be immune to health damage for ##$multiperk;## seconds. This cannot occur more often than once every ##$multiperk2;## seconds.
+
+Note: Skills and perks that increases the armor recovery rate are disabled when using this perk deck.

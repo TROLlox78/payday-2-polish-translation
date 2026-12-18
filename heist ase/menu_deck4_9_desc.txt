@@ -1,0 +1,5 @@
+All your weapons have a ##$multiperk;## chance to pierce enemy armor.
+
+Increases weapon swapping speed by ##$multiperk2;##.
+
+Deck Completion Bonus: Your chance of getting a higher quality item during a PAYDAY is increased by ##$multiperk3;##.

@@ -1,0 +1,1 @@
+The gate leading to the vault area is locked with a secondary security check. Hack the marked computers to find the code for the keypad that is located by the gate.

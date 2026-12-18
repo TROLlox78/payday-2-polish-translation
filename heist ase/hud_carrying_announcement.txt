@@ -1,0 +1,1 @@
+You are now carrying $CARRY_TYPE;

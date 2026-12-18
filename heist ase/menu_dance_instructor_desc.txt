@@ -1,0 +1,5 @@
+BASIC: ##$basic;##
+Your pistol magazine sizes are increased by ##$multibasic;## bullets.
+
+ACE: ##$pro;##
+You gain a ##$multipro;## increased rate of fire with pistols.

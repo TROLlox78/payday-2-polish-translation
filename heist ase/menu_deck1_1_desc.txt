@@ -1,0 +1,1 @@
+You grant ##$multiperk2;## damage reduction for players in your group. This bonus is doubled for you when you are under ##$multiperk3;## health.

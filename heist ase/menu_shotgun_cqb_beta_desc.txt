@@ -1,0 +1,5 @@
+BASIC: ##$basic;##
+You reload Shotguns ##$multibasic2;## faster.
+
+ACE: ##$pro;##
+You reload Shotguns ##$multipro;## faster. You gain a ##$multipro2;## increased steel sight zoom speed when using Shotguns.

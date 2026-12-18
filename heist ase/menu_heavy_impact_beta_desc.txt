@@ -1,0 +1,5 @@
+BASIC: ##$basic;##
+Your shots have a ##$multibasic;## chance to stagger all enemies except Bulldozers and Captain Winters.
+
+ACE: ##$pro;##
+Increases your stagger chance to ##$multipro;##.

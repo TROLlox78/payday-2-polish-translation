@@ -1,0 +1,7 @@
+BASIC: ##$basic;##
+You deploy and interact with all deployables ##$multibasic;## faster.
+
+ACE: ##$pro;##
+You can now equip a secondary deployable to bring with you. If your deployable is equipped as a secondary deployable, you can only bring half of what you would bring if it was equipped as a primary deployable.
+
+Press  to toggle between deployables.

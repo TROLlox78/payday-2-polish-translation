@@ -1,0 +1,3 @@
+You do ##$multiperk;## more damage. Does not apply to melee damage, throwables, grenade launchers, bows, crossbows and the HRL-7 Rocket Launcher.
+
+Increases your doctor bag interaction speed by ##$multiperk2;##.

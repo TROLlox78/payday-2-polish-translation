@@ -1,0 +1,1 @@
+Use the terminal to upload shipping information to Bain, which he'll use to try and track the correct truck.

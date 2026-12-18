@@ -1,0 +1,5 @@
+BASIC: ##$basic;##
+Crew members you revive take ##$multibasic3;## less damage for ##$multibasic2;## seconds.
+
+ACE: ##$pro;##
+The damage reduction is increased by an additional ##$multipro2;##.

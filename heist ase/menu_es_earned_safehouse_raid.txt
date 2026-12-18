@@ -1,0 +1,1 @@
+Earned from raid: $amount; coins

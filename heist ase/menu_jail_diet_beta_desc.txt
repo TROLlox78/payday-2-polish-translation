@@ -1,0 +1,5 @@
+BASIC: ##$basic;##
+You gain a ##$multibasic;## dodge chance for every ##$multibasic2;## points of detection rate under ##$multibasic3;## up to ##$multibasic4;##.
+
+ACE: ##$pro;##
+You gain a ##$multipro;## dodge chance for every ##$multipro2;## point of detection rate under ##$multipro3;## up to ##$multipro4;##.

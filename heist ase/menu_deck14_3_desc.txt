@@ -1,0 +1,3 @@
+Members of your crew also gains the effect of your Hysteria Stacks.
+
+Hysteria Stacks from multiple crew members do not stack and only the stacks that gives the highest damage absorption will have an effect.

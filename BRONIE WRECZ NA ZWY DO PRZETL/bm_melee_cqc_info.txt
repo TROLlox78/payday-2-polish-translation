@@ -1,0 +1,1 @@
+Knife with a poisoned tip that deals damage over time and has a chance to interrupt enemies

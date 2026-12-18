@@ -1,0 +1,5 @@
+BASIC: ##$basic;##
+##$multibasic;## from the bonus headshot damage is permanently applied to hitting enemies on the body. This skill is only activated by SMGs, LMGs, Assault Rifles or Special Weapons fired in automatic fire mode.
+
+ACE: ##$pro;##
+##$multipro;## from the bonus headshot damage is permanently applied to hitting enemies on the body. This skill is only activated by SMGs, LMGs, Assault Rifles or Special Weapons fired in automatic fire mode.

@@ -1,0 +1,5 @@
+Your chance to dodge is increased by an additional ##$multiperk;##.
+
+Your chance to be targeted while standing still and crouching is decreased by an additional ##$multiperk2;##.
+
+You answer pagers ##$multiperk3;## faster.

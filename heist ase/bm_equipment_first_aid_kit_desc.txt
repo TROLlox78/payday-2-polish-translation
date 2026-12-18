@@ -1,0 +1,5 @@
+The first aid kit is a collection of supplies and equipment for use in giving first aid.
+
+To use the first aid kit, you need to place it by holding . Once placed it cannot be moved, but it can be used by you and your crew by holding  to regain health.
+
+A deployed first aid kit can be used once and when it is consumed, it disappears.

@@ -1,0 +1,7 @@
+Bain wants you to do a classic bank hit. This job is about the cash shipment the bank just received.
+
+» Locate the bank
+» Find the thermal drill
+» Drill the vault
+» Keep the civilians in check
+» Escape with the money in the vault

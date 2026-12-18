@@ -1,0 +1,7 @@
+Killing an enemy at medium range has a ##$multiperk;## chance to spread panic among your enemies.
+
+Panic will make enemies go into short bursts of uncontrollable fear.
+
+This cannot occur more than once every ##$multiperk2;## seconds.
+
+Deck Completion Bonus: Your chance of getting a higher quality item during a PAYDAY is increased by ##$multiperk3;##.

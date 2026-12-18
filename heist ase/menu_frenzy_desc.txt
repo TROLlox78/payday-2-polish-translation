@@ -1,0 +1,5 @@
+BASIC: ##$basic;##
+You only get ##$multibasic;## of your maximum health and cannot heal above it but you take ##$multibasic2;## less damage and healing received is reduced by ##$multibasic3;##.
+
+ACE: ##$pro;##
+Damage taken is now reduced by ##$multipro;## and healing received is reduced by ##$multipro2;##.

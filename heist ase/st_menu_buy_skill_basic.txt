@@ -1,0 +1,2 @@
+Buy basic $cost;
+$points; point

@@ -1,0 +1,1 @@
+Earned from completed challenges: $amount; coins

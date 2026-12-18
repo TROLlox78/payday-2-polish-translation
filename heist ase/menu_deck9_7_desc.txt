@@ -1,0 +1,3 @@
+Killing an enemy at medium range recovers ##$multiperk;## armor.
+
+This cannot occur more than once every ##$multiperk2;## seconds.

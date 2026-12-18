@@ -1,0 +1,3 @@
+To use the Body Bag Case, you place it by holding . Once placed, it cannot be moved, but it can be used by you and your crew by holding  to gain a body bag.
+
+The Body Bag Case has limited uses. You can see how many uses are left by looking at the Body Bag Case. The Body Bag Case carries additional bags, used for the transportation of corpses during stealth.

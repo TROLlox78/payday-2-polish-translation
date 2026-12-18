@@ -1,0 +1,5 @@
+BASIC: ##$basic;##
+You gain the ability to automatically mark enemies within a ##$multibasic2;## meter radius around you after standing still for ##$multibasic3;## seconds while in stealth.
+
+ACE: ##$pro;##
+You gain access to all insider assets. Cleaning costs after killing a civilian is reduced by ##$multipro2;##.

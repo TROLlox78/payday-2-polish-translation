@@ -1,0 +1,5 @@
+BASIC: ##$basic;##
+You gain ##$multibasic;## weapon accuracy while firing from the hip.
+
+ACE: ##$pro;##
+Your accuracy penalty is decreased by ##$multipro;## when shooting while moving.

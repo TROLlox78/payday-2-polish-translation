@@ -1,0 +1,1 @@
+Your armor recovery rate is increased by ##$multiperk;##.

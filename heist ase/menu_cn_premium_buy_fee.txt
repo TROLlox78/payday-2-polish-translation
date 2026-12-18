@@ -1,0 +1,3 @@
+A fee will be deducted from your offshore account when you buy this contract.
+
+Offshore cost: $contract_fee;

@@ -1,0 +1,5 @@
+BASIC:##$basic;##
+Increases the time before you start getting detected by ##$multibasic3;## while in casing mode. You can also mark enemies while in casing mode.
+
+ACE:##$pro;##
+You can pick up items while in casing mode. You also gain ##$multipro;## more value to items and cash that you pick up.

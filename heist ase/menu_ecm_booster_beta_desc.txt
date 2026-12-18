@@ -1,0 +1,5 @@
+BASIC: ##$basic;##
+Your ECM jammer and feedback duration is increased by ##$multibasic;##.
+
+ACE: ##$pro;##
+Your ECM jammer can now also be used to open certain electronic doors.

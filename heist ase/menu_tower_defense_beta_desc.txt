@@ -1,0 +1,5 @@
+BASIC: ##$basic;##
+You can now carry ##$multibasic;## extra sentry gun.
+
+ACE: ##$pro;##
+You can now carry an additional ##$multipro;## extra sentry guns.

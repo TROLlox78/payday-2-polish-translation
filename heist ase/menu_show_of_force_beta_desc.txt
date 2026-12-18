@@ -1,0 +1,5 @@
+BASIC: ##$basic;##
+You take ##$multibasic;## less damage while interacting with objects.
+
+ACE: ##$pro;##
+Increases the armor of all Ballistic vests by ##$multipro2;##.

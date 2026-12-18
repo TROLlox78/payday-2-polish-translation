@@ -1,0 +1,7 @@
+BASIC: ##$basic;##
+Increases your supply of cable ties by ##$multibasic2;##. You can cable tie hostages ##$multibasic3;## faster. 
+
+ACE: ##$pro;##
+You and your crew gain ##$multipro;## damage absorption for each hostage you have. This effect stacks with up to a maximum of ##$multipro2;## hostages.
+
+Note: This skill does not stack with other players Forced Friendship skill.

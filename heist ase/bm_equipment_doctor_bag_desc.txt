@@ -1,0 +1,5 @@
+To use the doctor bag, you need to place it by holding . Once placed it cannot be moved, but it can be used by you and your crew by holding  to regain health. Using the doctor bag will reset the amount of times the player can get downed before going into custody. It can only be used twice.
+
+When the Doctor Bag is consumed, it disappears. You can see how many uses are left by looking at the Doctor Bag. 
+
+The Doctor Bag is a portable bag, usually used by a physician or other medical profession to transport medical supplies and medicine.

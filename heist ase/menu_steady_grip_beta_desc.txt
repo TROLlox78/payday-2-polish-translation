@@ -1,0 +1,5 @@
+BASIC: ##$basic;##
+You gain ##$multibasic;## weapon accuracy.
+
+ACE: ##$pro;##
+You gain ##$multipro;## weapon stability.

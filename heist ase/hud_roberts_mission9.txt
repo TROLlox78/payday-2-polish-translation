@@ -1,0 +1,1 @@
+Interact with the cage to send up the balloon and wait for the plane to pick it up.

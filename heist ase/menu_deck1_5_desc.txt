@@ -1,0 +1,5 @@
+Your crew will gain ##$multiperk;## more health.
+
+You will gain ##$multiperk2;## more health.
+
+Note: Crew perks do not stack.

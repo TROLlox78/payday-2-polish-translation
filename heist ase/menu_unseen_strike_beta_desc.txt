@@ -1,0 +1,7 @@
+BASIC: ##$basic;##
+If you do not lose any armor or health for ##$multibasic;## seconds, you gain ##$multibasic2;## critical hit chance for ##$multibasic3;## seconds.
+
+ACE: ##$pro;##
+The critical hit chance duration is increased to ##$multipro;## seconds.
+
+Taking any damage will cancel the effect.

@@ -1,0 +1,3 @@
+Killing an enemy with a melee weapon regenerates ##$multiperk;## health.
+
+This cannot occur more than once every ##$multiperk2;## seconds.

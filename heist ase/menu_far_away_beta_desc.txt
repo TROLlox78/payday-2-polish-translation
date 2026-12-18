@@ -1,0 +1,5 @@
+BASIC: ##$basic;##
+Your accuracy bonus while aiming down sights with Shotguns is increased by ##$multibasic;##.
+
+ACE: ##$pro;##
+You gain a ##$multipro;## increased effective range with Shotguns when aiming down sights.

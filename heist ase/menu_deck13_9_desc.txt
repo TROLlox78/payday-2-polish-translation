@@ -1,0 +1,4 @@
+Killing an enemy speeds up your armor recovery time depending on how much armor you have. The more armor the less recovery speed gained per kill.
+Armor recovery speed is reset whenever your armor recovers.
+
+Deck Completion Bonus: Your chance of getting a higher quality item during a PAYDAY is increased by ##$multiperk2;##.

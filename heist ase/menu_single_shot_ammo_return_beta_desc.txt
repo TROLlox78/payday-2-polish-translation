@@ -1,0 +1,5 @@
+BASIC: ##$basic;##
+Getting ##$multibasic;## headshots in less than ##$multibasic2;## seconds will refund ##$multibasic3;## bullet to your used weapon. Can only be triggered by SMGs, Assault Rifles and Sniper Rifles fired in single shot fire mode.
+
+ACE: ##$pro;##
+The amount of headshots required is reduced to ##$multipro;##.

@@ -1,0 +1,1 @@
+Use the keypad to start the time lock on the door which will open the security gate to the vault area.

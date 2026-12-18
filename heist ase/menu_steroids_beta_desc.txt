@@ -1,0 +1,5 @@
+BASIC: ##$basic;##
+Your melee attacks against non-special enemies do ##$multibasic;## more damage.
+
+ACE: ##$pro;##
+Your melee attacks against special enemies do ##$multipro;## more damage.

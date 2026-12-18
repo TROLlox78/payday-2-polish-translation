@@ -1,0 +1,5 @@
+BASIC: ##$basic;##
+You regenerate ##$multibasic3;## armor for each successful headshot. This can not occur more than once every ##$multibasic2;## seconds.
+
+ACE: ##$pro;##
+You regenerate an additional ##$multipro3;## armor for each successful headshot.

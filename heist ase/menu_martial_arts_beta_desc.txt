@@ -1,0 +1,5 @@
+BASIC:##$basic;##
+You take ##$multibasic;## less damage from all melee attacks. Because of training.
+
+ACE: ##$pro;##
+You are ##$multipro;## more likely to knock down enemies with a melee strike.

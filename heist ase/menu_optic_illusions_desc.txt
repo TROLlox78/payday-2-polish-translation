@@ -1,0 +1,5 @@
+BASIC: ##$basic;##
+You are ##$multibasic;## less likely to be targeted by enemies.
+
+ACE: ##$pro;##
+You gain ##$multipro;## concealment for each silenced weapon you equip and reduces the concealment penalty of silencers by ##$multipro2;##.

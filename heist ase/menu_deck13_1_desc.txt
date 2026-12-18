@@ -1,0 +1,5 @@
+While your armor is up, you will store ##$multiperk;## health for every ##$multiperk2;## enemy you or your crew kills.
+
+When your armor has been completely depleted and then starts to regenerate, you will gain health equal to the stored health amount.
+
+Maximum amount of stored health depends on your equipped armor.

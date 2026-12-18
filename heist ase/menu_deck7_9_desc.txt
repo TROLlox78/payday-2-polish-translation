@@ -1,0 +1,5 @@
+Standing still and crouching increases your armor recovery rate by ##$multiperk;##.
+
+You gain ##$multiperk2;## crouching movement speed.
+
+Deck Completion Bonus: Your chance of getting a higher quality item during a PAYDAY is increased by ##$multiperk2;##.

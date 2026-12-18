@@ -1,0 +1,1 @@
+Potential stealth bonus: +$bonus;% EXP.

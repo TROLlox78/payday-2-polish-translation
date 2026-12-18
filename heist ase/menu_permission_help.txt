@@ -1,0 +1,1 @@
+Set who will be able to join this game. Public game can be joined by anyone while Friends-Only game can only be joined by your friends. Private games are invite-only.

@@ -1,0 +1,7 @@
+BASIC: ##$basic;##
+When you kill an enemy with a Shotgun or the OVE9000 portable saw, you receive a ##$multibasic;## damage increase for ##$multibasic2;## seconds.
+
+ACE: ##$pro;##
+The damage bonus now applies to all weapons. Skill must still be activated using a Shotgun or the OVE9000 portable saw. Your weapon swap speed is increased by ##$multipro;##
+
+Note: Does not apply to melee damage, throwables, grenade launchers, bows, crossbows and the HRL-7 Rocket Launcher.

@@ -1,0 +1,3 @@
+Increase health gained from ammo packs by additional ##$multiperk;##.
+
+Deck Completion Bonus: Your chance of getting a higher quality item during a PAYDAY is increased by ##$multiperk2;##.

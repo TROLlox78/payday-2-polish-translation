@@ -1,0 +1,3 @@
+All berserker state effects in this perk deck will start at ##$multiperk;## health instead of ##$multiperk2;##.
+
+Deck Completion Bonus: Your chance of getting a higher quality item during a PAYDAY is increased by ##$multiperk3;##.

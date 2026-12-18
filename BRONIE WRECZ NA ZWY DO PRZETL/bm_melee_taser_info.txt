@@ -1,0 +1,1 @@
+Device that electrocutes and interrupts targets on touch

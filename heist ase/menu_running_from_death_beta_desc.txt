@@ -1,0 +1,5 @@
+BASIC: ##$basic;##
+You reload and swap weapons ##$multibasic;## faster for ##$multibasic2;## seconds after being revived.
+
+ACE: ##$pro;##
+You move ##$multipro;## faster for ##$multipro2;## seconds after being revived.

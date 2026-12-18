@@ -1,0 +1,1 @@
+The lower your health, the more armor recovery rate you have. When your health is below ##$multiperk;##, you will gain up to an additional ##$multiperk2;## armor recovery rate.

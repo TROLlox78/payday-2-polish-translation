@@ -1,0 +1,7 @@
+You gain an additional ##$multiperk;## more armor.
+
+Reduces the armor recovery time for you and your crew by ##$multiperk2;##.
+
+Note: Crew perks do not stack.
+
+Deck Completion Bonus: Your chance of getting a higher quality item during a PAYDAY is increased by ##$multiperk3;##.

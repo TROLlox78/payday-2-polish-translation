@@ -1,0 +1,5 @@
+BASIC: ##$basic;##
+You take ##$multibasic;## less damage for ##$multibasic2;## seconds after being revived.
+
+ACE: ##$pro;##
+You gain ##$multipro;## of your maximum health after being revived.

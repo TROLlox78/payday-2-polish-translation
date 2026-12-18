@@ -1,0 +1,5 @@
+BASIC: ##$basic;##
+Decreases your First Aid Kit and Doctor Bag deploy time by ##$multibasic;##.
+
+ACE: ##$pro;##
+Crew members that use your First Aid Kits or Doctor Bags take ##$multipro;## less damage for ##$multipro2;## seconds.

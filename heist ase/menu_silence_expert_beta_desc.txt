@@ -1,0 +1,5 @@
+BASIC: ##$basic;##
+You gain ##$multibasic;## weapon stability and ##$multibasic2;## snap to zoom speed increase with silenced weapons.
+
+ACE: ##$pro;##
+You gain ##$multipro3;## weapon accuracy with silenced weapons.

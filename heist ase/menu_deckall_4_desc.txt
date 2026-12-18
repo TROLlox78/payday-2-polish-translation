@@ -1,0 +1,5 @@
+You gain ##$multiperk;## increased concealment.
+
+When wearing armor, your movement speed is ##$multiperk2;## less affected.
+
+You gain ##$multiperk3;## more experience when you complete days and jobs.

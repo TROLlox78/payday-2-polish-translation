@@ -1,0 +1,7 @@
+This is a classic bank job. Break the vault, empty the deposit boxes and get the loot out. Simple. Bain's intel says this branch has the lowest hit-rate in the country. It's time to change that.
+
+» Search the environment for keycards. Two are needed for the vault
+» Failing that, use a drill on the vault
+» Crack open the deposit boxes
+» Assemble the skyhook
+» Get the money out

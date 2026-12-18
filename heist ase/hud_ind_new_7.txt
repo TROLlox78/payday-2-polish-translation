@@ -1,0 +1,1 @@
+The tiles in the chamber of the Diamond are pressure-sensitive, create a safe path across them.

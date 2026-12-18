@@ -1,0 +1,4 @@
+##$multiperk;## of damage you deal is converted into Hysteria Stacks, up to ##$multiperk2;## every ##$multiperk3;## seconds. Max amount of stacks is ##$multiperk4;##.
+
+Hysteria Stacks
+You gain ##$multiperk5;## damage absorption for every ##$multiperk6;## stacks of Hysteria. Hysteria Stacks decays ##$multiperk7;## every ##$multiperk8;## seconds.

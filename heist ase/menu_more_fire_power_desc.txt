@@ -1,0 +1,5 @@
+BASIC: ##$basic;##
+You gain ##$multibasic;## more shaped charge and ##$multibasic2;## more trip mines.
+
+ACE: ##$pro;##
+You gain ##$multipro;## more shaped charges and ##$multipro2;## more trip mines.

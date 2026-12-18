@@ -1,0 +1,5 @@
+Increases the maximum health that can be stored by ##$multiperk;##.
+
+You gain ##$multiperk2;## more health.
+
+Your chance to dodge is increased by ##$multiperk3;##.

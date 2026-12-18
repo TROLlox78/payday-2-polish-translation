@@ -1,0 +1,5 @@
+BASIC: ##$basic;##
+You revive crew members ##$multibasic;## faster. Shouting at your teammates will increase their movement speed by ##$multibasic2;## for ##$multibasic3;## seconds.
+
+ACE: ##$pro;##
+There is a ##$multipro;## chance that you can revive crew members at a distance by shouting at them. This cannot occur more than once every ##$multipro2;## seconds.

@@ -1,0 +1,5 @@
+BASIC: ##$basic;##
+Your weapon stability with all shotguns is increased by ##$multibasic;##. You deal ##$multibasic2;## more damage with Shotguns.
+
+ACE: ##$pro;##
+You deal an additional ##$multipro2;## more damage with shotguns.

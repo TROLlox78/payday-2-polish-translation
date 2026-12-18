@@ -1,0 +1,7 @@
+BASIC: ##$basic;##
+Instead of getting downed instantly, you gain the ability to keep on fighting for ##$multibasic2;## seconds with a ##$multibasic3;## movement penalty before going down.
+
+Note: Does not trigger on fall or fire damage. 
+
+ACE: ##$pro;##
+Increases the duration of Swan Song by ##$multipro;## seconds. Ammunition won't be depleted while the effect is active.

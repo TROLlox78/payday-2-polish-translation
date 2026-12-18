@@ -1,0 +1,1 @@
+Players with reputation lower than this setting will not be able to join the game. You can not set it higher than your current reputation.

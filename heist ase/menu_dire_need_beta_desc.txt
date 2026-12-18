@@ -1,0 +1,5 @@
+BASIC: ##$basic;##
+When your armor breaks, the first shot on every enemy will cause that enemy to stagger. This effect ends when your armor recovers.
+
+ACE: ##$pro;##
+The effect persists for ##$multipro;## seconds after your armor has recovered.

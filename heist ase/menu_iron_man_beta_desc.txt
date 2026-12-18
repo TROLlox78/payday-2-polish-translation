@@ -1,0 +1,5 @@
+BASIC: ##$basic;##
+Increases the armor recovery rate for you and your crew by ##$multibasic2;##.
+
+ACE: ##$pro;##
+Enables your weapons to have a chance to knock back Shield enemies when attacking them. Ranged weapons' knock back chance is increased the higher the total damage of the weapon is. Melee weapons' knock back chance is ##$multipro2;##.

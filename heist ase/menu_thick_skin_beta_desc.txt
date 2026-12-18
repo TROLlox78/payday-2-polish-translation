@@ -1,0 +1,5 @@
+BASIC:##$basic;##
+Increases the concealment of melee weapons by ##$multibasic2;##.
+
+ACE: ##$pro;##
+Increases the concealment of all ballistic vests by ##$multipro2;##.

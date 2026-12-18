@@ -1,0 +1,5 @@
+BASIC: ##$basic;##
+You can now deploy ##$multibasic;## Doctor Bags instead of just one.
+
+ACE: ##$pro;##
+Your doctor bags have ##$multipro;## more charges.

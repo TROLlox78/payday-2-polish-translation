@@ -1,0 +1,7 @@
+BASIC: ##$basic;##
+Your SMGs, LMGs and Assault Rifles gain ##$multibasic;## more bullets in their magazines. This does not affect the "Lock n' Load" Ace skill.
+
+ACE: ##$pro;##
+Your ranged weapons can now pierce through enemy body armor.
+
+Note: Does not apply to throwable weapons.

@@ -1,0 +1,3 @@
+When you pick up ammo, you trigger an ammo pickup for ##$multiperk;## of normal pickup to other players in your team.
+
+Cannot occur more than once every ##$multiperk2;## seconds.

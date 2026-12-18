@@ -1,0 +1,6 @@
+BASIC: ##$basic;##
+Enemies you mark take ##$multibasic;## more damage.
+
+ACE: ##$pro;##
+Enemies you mark take an additional ##$multipro;## damage when further away than ##$multipro2;## meters.
+Increase the duration of marked enemies by ##$multipro3;## and you can now mark specials by aiming at them with any weapon.

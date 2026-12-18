@@ -1,0 +1,1 @@
+Collect a ticket to the garage. This will open the gate.

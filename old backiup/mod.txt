@@ -1,0 +1,21 @@
+{
+	"name" : "Payday 2: Polish translation",
+	"author" : "TROLlox_78",
+	"version" : "0.4",
+	"priority" : 22,
+	"hooks" : [
+		{
+            "hook_id" : "lib/managers/localizationmanager",
+            "script_path" : "lua/ONIONLocalizationManager.lua"
+		},
+
+        {
+            "hook_id" : "lib/utils/LevelLoadingScreenGuiScript",
+            "script_path" : "lua/LevelLoadingScreenGuiScript.lua"
+		},
+        {
+            "hook_id" : "lib/utils/lightloadingscreenguiscript",
+            "script_path" : "lua/lightloadingscreenguiscript.lua"
+		}
+	]
+}

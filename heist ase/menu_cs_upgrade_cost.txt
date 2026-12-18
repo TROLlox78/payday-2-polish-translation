@@ -1,0 +1,1 @@
+It will cost ##$cost;## Continental Coins to upgrade this room.

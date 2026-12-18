@@ -1,0 +1,5 @@
+You and your crew's stamina is increased by ##$multiperk;##.
+
+Increases your shout distance by ##$multiperk2;##.
+
+Note: Crew perks do not stack.

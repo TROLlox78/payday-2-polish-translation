@@ -1,0 +1,5 @@
+BASIC: ##$basic;##
+You can now hip-fire with your weapons while sprinting.
+
+ACE: ##$pro;##
+Killing ##$multipro;## enemies with SMGs, LMGs, Assault Rifles or Special Weapons set on automatic fire mode will reduce your next reload time by up to ##$multipro2;##. This bonus is reduced by ##$multipro3;## for each bullet above ##$multipro4;## in the total magazine size, down to a minimum of ##$multipro5;## reload time reduction.

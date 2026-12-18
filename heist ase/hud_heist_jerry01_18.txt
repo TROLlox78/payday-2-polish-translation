@@ -1,0 +1,1 @@
+Prevent your escape being tracked by using C4 to destroy Murkywater's radar and communication equipment.

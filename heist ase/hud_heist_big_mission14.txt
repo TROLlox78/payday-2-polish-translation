@@ -1,0 +1,1 @@
+Identification step 1/3: Scan the thumb in the fingerprint scanner.

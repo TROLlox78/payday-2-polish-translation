@@ -1,0 +1,1 @@
+When you get healed from picking up ammo packs, your teammates also get healed for ##$multiperk;## of the amount.

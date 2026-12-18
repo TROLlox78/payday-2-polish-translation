@@ -1,0 +1,1 @@
+Wait until the server is exposed before you hit them! That server is the only way to make our transaction!

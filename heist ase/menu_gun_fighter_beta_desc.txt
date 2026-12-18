@@ -1,0 +1,5 @@
+BASIC: ##$basic;##
+The base damage of all pistols is increased by ##$multibasic2;##.
+
+ACE: ##$pro;##
+The base damage of all pistols is increased by an additional ##$multipro2;## damage.

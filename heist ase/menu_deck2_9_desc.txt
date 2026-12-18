@@ -1,0 +1,5 @@
+You gain an additional ##$multiperk;## more health.
+
+You regenerate ##$multiperk2;## of your life every ##$multiperk3;## seconds.
+
+Deck Completion Bonus: Your chance of getting a higher quality item during a PAYDAY is increased by ##$multiperk4;##.

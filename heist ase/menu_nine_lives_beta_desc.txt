@@ -1,0 +1,5 @@
+BASIC: ##$basic;##
+You gain a ##$multibasic2;## increase to your bleedout health.
+
+ACE: ##$pro;##
+You gain the ability to get downed ##$multipro2;## more time before going into custody.

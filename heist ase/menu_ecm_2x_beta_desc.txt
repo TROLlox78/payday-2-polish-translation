@@ -1,0 +1,5 @@
+BASIC: ##$basic;##
+You can now place ##$multibasic;## ECM jammers instead of just one.
+
+ACE: ##$pro;##
+The ECM jammer duration is increased by an additional ##$multipro;## and the ECM feedback duration lasts ##$multipro2;## longer. Pagers are delayed by the ECM jammer.

@@ -1,0 +1,8 @@
+BASIC: ##$basic;##
+You can convert a non-special enemy to fight on your side.
+This can not be done during stealth and the enemy must have surrendered in order for you to convert them.
+
+You can only convert one non-special enemy at a time.
+
+ACE: ##$pro;##
+Your converted enemy takes ##$multipro;## less damage and deal ##$multipro2;## more damage. The time to convert an enemy is reduced by ##$multipro3;##.

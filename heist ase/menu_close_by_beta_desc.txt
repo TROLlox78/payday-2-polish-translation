@@ -1,0 +1,5 @@
+BASIC: ##$basic;##
+You can now hip-fire with your Shotguns while sprinting.
+
+ACE: ##$pro;##
+Your rate of fire is increased by ##$multipro;## while firing from the hip with single shot Shotguns. Shotguns with magazines have their magazine sizes increased by ##$multipro2;## shells.

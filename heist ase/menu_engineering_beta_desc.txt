@@ -1,0 +1,5 @@
+BASIC: ##$basic;##
+You can now select a less noisy version of the sentry guns, making them much less likely to be targeted by enemies.
+
+ACE: ##$pro;##
+You can now toggle AP rounds on your sentry guns, lowering the rate of fire by ##$multipro;##, but increasing damage by ##$multipro2;## and allowing it to pierce through enemies and shields.

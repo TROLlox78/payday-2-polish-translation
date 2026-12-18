@@ -1,0 +1,1 @@
+Retrieve the encrypted flash drive containing the access codes from the laptop in the office.

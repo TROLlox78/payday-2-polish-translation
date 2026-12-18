@@ -1,0 +1,3 @@
+Increases the amount of health stored from kills by ##$multiperk;##.
+
+You gain ##$multiperk2;## more health.

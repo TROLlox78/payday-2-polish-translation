@@ -1,0 +1,3 @@
+Killing an enemy regenerates ##$multiperk;## armor.
+
+This cannot occur more than once every ##$multiperk2;## seconds.

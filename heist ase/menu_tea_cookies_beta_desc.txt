@@ -1,0 +1,5 @@
+BASIC: ##$basic;##
+Adds ##$multibasic2;## more First Aid Kits to your inventory.
+
+ACE: ##$pro;##
+Adds ##$multipro3;## First Aid Kits to your inventory. Your deployed First Aid Kits will be automatically used if a player is downed within a ##$multipro2;## meter radius of the First Aid Kit. This cannot occur more than once every ##$multipro4;## seconds.

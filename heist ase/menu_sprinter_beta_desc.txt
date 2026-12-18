@@ -1,0 +1,5 @@
+BASIC: ##$basic;##
+Your stamina starts regenerating ##$multibasic;## earlier and ##$multibasic2;## faster. You also sprint ##$multibasic2;## faster.
+
+ACE: ##$pro;##
+You have a ##$multipro;## increased chance to dodge while sprinting. You gain ##$multipro3;## chance to dodge while ziplining.

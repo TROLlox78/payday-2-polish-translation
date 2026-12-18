@@ -1,0 +1,5 @@
+BASIC: ##$basic;##
+Increases your armor recovery rate by ##$multibasic2;##.
+
+ACE: ##$pro;##
+Reduces the visual effect duration of Flashbangs by ##$multipro2;##.

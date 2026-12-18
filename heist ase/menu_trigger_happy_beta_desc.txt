@@ -1,0 +1,5 @@
+BASIC: ##$basic;##
+For every hit with a pistol you gain a ##$multibasic4;## damage boost that lasts for ##$multibasic2;## seconds. Stacks up to ##$multibasic3;## times.
+
+ACE: ##$pro;##
+Increases the damage boost duration to ##$multipro2;## seconds.

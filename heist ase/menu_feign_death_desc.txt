@@ -1,0 +1,5 @@
+BASIC: ##$basic;##
+When you get downed, you have a ##$multibasic;## chance to instantly get revived.
+
+ACE: ##$pro;##
+The chance to get instantly revived is increased by an additional ##$multipro;##.

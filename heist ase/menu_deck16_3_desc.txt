@@ -1,0 +1,1 @@
+Every ##$multiperk;## health missing will increase the amount of armor gained from kills by ##$multiperk2;##.

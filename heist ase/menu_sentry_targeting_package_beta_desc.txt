@@ -1,0 +1,5 @@
+BASIC: ##$basic;##
+Your sentry guns gain a ##$multibasic;## increase in accuracy.
+
+ACE: ##$pro;##
+Your sentry guns rotation speed is increased by ##$multipro;##. Your sentry guns also have  ##$multipro2;## more ammunition.

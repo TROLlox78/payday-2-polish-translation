@@ -1,0 +1,1 @@
+Wait for the winch to finish moving BFD into position above the vault.

@@ -1,0 +1,1 @@
+Change the damage absorption of your Hysteria Stacks on you and your crew to ##$multiperk;## damage absorption for every ##$multiperk2;## stacks of Hysteria.

@@ -1,0 +1,3 @@
+When you are surrounded by three enemies or more, you receive an additional ##$multiperk;## less damage from enemies.
+
+Each successful melee hit grants an additional ##$multiperk2;## melee damage boost for ##$multiperk3;## seconds and can stack up to ##$multiperk4;## times.

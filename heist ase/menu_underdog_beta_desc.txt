@@ -1,0 +1,5 @@
+BASIC: ##$basic;##
+When three or more enemies are within ##$multibasic;## meters of you, you receive a ##$multibasic2;## damage bonus that lasts for ##$multibasic3;## seconds.
+
+ACE: ##$pro;##
+When three or more enemies are within ##$multipro;## meters of you, you also receive a ##$multipro2;## damage reduction that lasts for ##$multipro3;## seconds.

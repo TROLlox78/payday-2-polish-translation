@@ -1,0 +1,1 @@
+Every ##$multiperk;## health missing will reduce the ##$multiperk2;## second cooldown to kill regen by ##$multiperk3;## second.

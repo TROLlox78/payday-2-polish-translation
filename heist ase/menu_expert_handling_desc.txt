@@ -1,0 +1,5 @@
+BASIC: ##$basic;##
+Each successful pistol hit gives you a ##$multibasic;## increased accuracy bonus for ##$multibasic2;## seconds and can stack ##$multibasic3;## times.
+
+ACE: ##$pro;##
+You reload all pistols ##$multipro2;## faster.

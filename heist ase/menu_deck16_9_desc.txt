@@ -1,0 +1,3 @@
+Every ##$multiperk;## armor missing will reduce the ##$multiperk2;## second cooldown to kill regen by ##$multiperk3;## second.
+
+Deck Completion Bonus: Your chance of getting a higher quality item during a PAYDAY is increased by ##$multiperk4;##.

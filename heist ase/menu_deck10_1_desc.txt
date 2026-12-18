@@ -1,0 +1,5 @@
+Ammo packs you pick up also yield medical supplies and heals you for ##$multiperk;## to ##$multiperk2;## health.
+
+Cannot occur more than once every ##$multiperk3;## seconds.
+
+If the Gambler's current health is lower than another player's, the heal effect on the Gambler is increased by ##$multiperk4;##. Stacks up to three times.

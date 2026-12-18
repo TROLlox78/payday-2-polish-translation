@@ -1,0 +1,5 @@
+BASIC: ##$basic;##
+The cost of deploying a sentry gun is reduced by ##$multibasic;##.
+
+ACE: ##$pro;##
+Your sentry guns gain a protective shield.

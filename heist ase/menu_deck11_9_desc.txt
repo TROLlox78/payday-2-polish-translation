@@ -1,0 +1,5 @@
+Damaging an enemy now heals ##$multiperk;## life points every ##$multiperk2;## seconds for ##$multiperk3;## seconds.
+
+Increase your chance to pierce enemy armor by ##$multiperk4;##.
+
+Deck Completion Bonus: Your chance of getting a higher quality item during a PAYDAY is increased by ##$multiperk5;##.

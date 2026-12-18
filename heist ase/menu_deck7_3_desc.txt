@@ -1,0 +1,3 @@
+Standing still and crouching decreases your chances to be targeted by ##$multiperk;##.
+
+You bag corpses ##$multiperk2;## faster.

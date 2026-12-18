@@ -1,0 +1,5 @@
+To use the ECM Jammer, you need to place it by holding . Once placed it cannot be moved and it will be active for 20 seconds.
+
+You can toggle the ECM Jammer by pressing . The ECM Jammer then has a chance to incapacitate your enemies within a certain radius. When consumed, it stops working.
+
+An Electronic Countermeasure (ECM) is an electronic device designed to trick radar, sonar and other detection systems, easing your way towards your goal.

@@ -1,0 +1,1 @@
+Keep the civilians from activating the alarm until Bain is finished scanning the database.

@@ -1,0 +1,3 @@
+Your armor recovery rate is increased by ##$multiperk;##.
+
+When your armor gets depleted you will be immune to health damage for ##$multiperk2;## seconds. This cannot occur more often than once every ##$multiperk3;## seconds.

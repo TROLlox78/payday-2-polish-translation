@@ -1,0 +1,5 @@
+BASIC: ##$basic;##
+Your trip mines now spread fire around the area of detonation for ##$multibasic;## seconds in a ##$multibasic2;## meter diameter.
+
+ACE: ##$pro;##
+Increases the fire effect duration by ##$multipro;## seconds and increases the fire effect radius by ##$multipro2;##.

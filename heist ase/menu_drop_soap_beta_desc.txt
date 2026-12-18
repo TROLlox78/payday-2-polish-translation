@@ -1,0 +1,5 @@
+BASIC: ##$basic;##
+When charging your melee weapon you will counterattack enemies that try to strike you, knocking them down. The knockdown does not deal any damage.
+
+ACE: ##$pro;##
+You gain the ability to counter attack cloakers and their kicks.

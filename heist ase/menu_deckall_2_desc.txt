@@ -1,0 +1,1 @@
+Increases your headshot damage by ##$multiperk;##.
